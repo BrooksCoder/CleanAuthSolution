@@ -1,0 +1,6 @@
+@CleanAuth.WebApi_HostAddress = http://localhost:5156
+
+GET {{CleanAuth.WebApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
